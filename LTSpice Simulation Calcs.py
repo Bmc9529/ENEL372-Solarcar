@@ -8,13 +8,13 @@ V_source = 15            # Source voltage (V)
 V_output = 7             # Output voltage (V)
 delta_V_out = V_output * 0.01
 delta_V_source = V_source * 0.01
-f_switch = 80e3          # Switching frequency (Hz)
-I_output = 2.5           # Output current (A)
+f_switch = 25e3          # Switching frequency (Hz)
+I_output = 2.5         # Output current (A)
 duty_ratio = 0.5         # Duty ratio
-chosen_inductance = 150e-6
+chosen_inductance = 250e-6
 max_flux_density = 0.3
 core_area = 55.4e-6
-chosen_windings = 23
+chosen_windings = 45
 permeability_air = 1600
 permeability_free_space = 4 * math.pi * 1e-7
 
