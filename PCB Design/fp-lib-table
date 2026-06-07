@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "TC4420-SOIC")(type "KiCad")(uri "${KIPRJMOD}/Parts/TC4420-SOIC/footprints.pretty")(options "")(descr ""))
+)
